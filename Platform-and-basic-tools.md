@@ -60,13 +60,4 @@ wget https://raw.githubusercontent.com/start-jsk/denso/indigo-devel/vs060/model/
 mv denso-vs060.mujin.dae robots/denso_vs060.dae
 </pre>
 </div>
-
-
-
-                    <footer>
-                        <a href="../index.html">Open-Source Robotics
-                        Cavern</a> ©
-                        2016 <a href="http://www.normalesup.org/~pham/">Quang-Cuong
-                        Pham</a>
-                    </footer>
                 </article>
