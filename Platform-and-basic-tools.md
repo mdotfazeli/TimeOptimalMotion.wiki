@@ -1,6 +1,3 @@
-<!-- This content is under a Creative Commons Attribution 4.0 license. -->
-<!-- See https://creativecommons.org/licenses/by/4.0/ -->
-
 <div class="section" id="ubuntu">
 <h2>Ubuntu</h2>
 <ol class="arabic simple">
