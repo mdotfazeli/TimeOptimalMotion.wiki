@@ -5,9 +5,9 @@ positions and orientations within a container on the table as well as one 6 DOF 
 <div class="figure align-center">
 <img alt="Pick and place" src="http://osrobotics.org/figures/assignments/pick_and_place.png" style="height: 400px;">
 <div class="legend">
-<p align="center">Fig. 1: Environment of the assignment.</p></div>
+<p align="center">Fig. 1: Environment of the problem.</p></div>
 </div>
-<p>We are required to move the green boxes from the container towards
+<p>Let's say that we are required to move the green boxes from the container towards
 the blue destination bays. The sequence of motions is as follows:</p>
 <ol class="arabic simple">
 <li>Move the robot to a correct grasping position, i.e. gripper
