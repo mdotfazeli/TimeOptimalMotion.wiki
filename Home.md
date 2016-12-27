@@ -58,7 +58,7 @@ folder, see the <a class="reference external" href="platform.html#git">Git insta
 positions and orientations within the container, as shown in
 Fig. 1.</p>
 <div class="figure align-center">
-<img alt="Pick and place" src="../figures/assignments/pick_and_place.png" style="height: 400px;">
+<img alt="Pick and place" src="http://osrobotics.org/figures/assignments/pick_and_place.png" style="height: 400px;">
 <div class="legend">
 Fig. 1: Environment of the assignment.</div>
 </div>
