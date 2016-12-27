@@ -124,9 +124,9 @@ sudo make install
 <pre class="code bash literal-block">openrave data/lab1.env.xml
 </pre>
 <div class="figure align-center">
-<img alt="OpenRAVE QtCoin Viewer" src="../figures/installation/openrave_qtcoin.png" style="height: 400px;">
+<img alt="OpenRAVE QtCoin Viewer" src="http://osrobotics.org/figures/installation/openrave_qtcoin.png" style="height: 400px;">
 <div class="legend">
-Fig. 1: OpenRAVE QtCoin Viewer.</div>
+<p align="center">Fig. 1: OpenRAVE QtCoin Viewer.</p></div>
 </div>
 </div>
 </div>
