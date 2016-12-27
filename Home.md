@@ -1,5 +1,5 @@
 <div class="admonition-exercise admonition">
-<h2>Problem Description</h2>
+<h1>Problem Description</h1>
 <p>Consider the environment which is shown in Fig. 1. Note that there are 40 green boxes, on 20 layers, at random
 positions and orientations within a container on the table as well as one 6 DOF manipulator placed on a rectangular base.</p>
 <div class="figure align-center">
