@@ -1,4 +1,5 @@
 <div class="section" id="ubuntu">
+<h1>Platform and basic tools<h1>
 <h2>Ubuntu</h2>
 <ol class="arabic simple">
 <li>Download <a class="reference external" href="https://www.ubuntu.com/download/desktop">Ubuntu 16.04 Desktop</a>.</li>
