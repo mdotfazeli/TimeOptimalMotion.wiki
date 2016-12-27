@@ -1,5 +1,3 @@
-<article>
-
 <!-- This content is under a Creative Commons Attribution 4.0 license. -->
 <!-- See https://creativecommons.org/licenses/by/4.0/ -->
 
@@ -60,4 +58,3 @@ wget https://raw.githubusercontent.com/start-jsk/denso/indigo-devel/vs060/model/
 mv denso-vs060.mujin.dae robots/denso_vs060.dae
 </pre>
 </div>
-                </article>
