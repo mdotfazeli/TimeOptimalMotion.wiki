@@ -1,11 +1,10 @@
 <div class="admonition-exercise admonition">
-
-<p>Note that we have generated 40 green boxes, on 20 layers, at random
-positions and orientations within the container, as shown in
-Fig. 1.</p>
+<header>Problem Description</header>
+<p>Consider the environment shown in Fig. 1. Note that there are 40 green boxes, on 20 layers, at random
+positions and orientations within the container on the table as well as one 6 DOF.</p>
 <div class="figure align-center">
 <img alt="Pick and place" src="http://osrobotics.org/figures/assignments/pick_and_place.png" style="height: 400px;">
-<div class="legend">
+<div class="legend align-center">
 Fig. 1: Environment of the assignment.</div>
 </div>
 <p>You are required to move the green boxes from the container towards
